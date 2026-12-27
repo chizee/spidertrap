@@ -1,0 +1,6 @@
+version: "1"
+rules:
+  - base: latest
+    upstream: just5ky:latest
+    mergeMethod: hardreset
+    mergeUnstable: true
